@@ -161,7 +161,7 @@ a { color: inherit; }
   .duo, .bloc-grille, .bloc-inverse .bloc-grille, .devis-grille, .etapes { grid-template-columns: 1fr; }
   .bloc-inverse .paire { order: -1; }
   .bloc-photo { aspect-ratio: 4 / 3; }
-  .paire img, .paire img:first-child { aspect-ratio: 3 / 4; }
+  .paire img, .paire img:first-child { aspect-ratio: 1; }
   .gal-grille { grid-template-columns: 1fr 1fr; }
   .gal-grille img:first-child { grid-column: 1 / -1; aspect-ratio: 16 / 10; height: auto; }
   .formulaire { grid-template-columns: 1fr; }
